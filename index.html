@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Love Chemical Reactions of Heartbreak</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: white;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .reactions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .reaction-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .reaction-number {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #ffd700;
+        }
+
+        .reaction-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .reaction-description {
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .summary-section {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .summary-section:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .summary-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .emoji {
+            font-size: 1.5rem;
+            margin-right: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .reactions-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 10 Love Chemical Reactions of Heartbreak 🧪</h1>
+        
+        <div class="reactions-grid">
+            <!-- Reaction 1 -->
+            <div class="reaction-card" onclick="speakText('Oxytocin Detoxification: Your brain reduces oxytocin production, causing withdrawal symptoms similar to quitting an addiction.')">
+                <div class="reaction-number">1️⃣</div>
+                <div class="reaction-title">Oxytocin Detoxification</div>
+                <div class="reaction-description">
+                    Your brain reduces oxytocin production, causing withdrawal symptoms similar to quitting an addiction.
+                </div>
+            </div>
+
+            <!-- Reaction 2 -->
+            <div class="reaction-card" onclick="speakText('Cortisol Surge: Stress hormones flood your system, creating anxiety and sleep disturbances as your body adjusts.')">
+                <div class="reaction-number">2️⃣</div>
+                <div class="reaction-title">Cortisol Surge</div>
+                <div class="reaction-description">
+                    Stress hormones flood your system, creating anxiety and sleep disturbances as your body adjusts.
+                </div>
+            </div>
+
+            <!-- Reaction 3 -->
+            <div class="reaction-card" onclick="speakText('Dopamine Depletion: The reward center of your brain experiences withdrawal, making everything seem less enjoyable temporarily.')">
+                <div class="reaction-number">3️⃣</div>
+                <div class="reaction-title">Dopamine Depletion</div>
+                <div class="reaction-description">
+                    The reward center of your brain experiences withdrawal, making everything seem less enjoyable temporarily.
+                </div>
+            </div>
+
+            <!-- Reaction 4 -->
+            <div class="reaction-card" onclick="speakText('Serotonin Imbalance: Mood-regulating neurotransmitters fluctuate, causing emotional volatility and sadness.')">
+                <div class="reaction-number">4️⃣</div>
+                <div class="reaction-title">Serotonin Imbalance</div>
+                <div class="reaction-description">
+                    Mood-regulating neurotransmitters fluctuate, causing emotional volatility and sadness.
+                </div>
+            </div>
+
+            <!-- Reaction 5 -->
+            <div class="reaction-card" onclick="speakText('Endorphin Crash: Natural painkillers decrease, intensifying emotional pain and physical discomfort.')">
+                <div class="reaction-number">5️⃣</div>
+                <div class="reaction-title">Endorphin Crash</div>
+                <div class="reaction-description">
+                    Natural painkillers decrease, intensifying emotional pain and physical discomfort.
+                </div>
+            </div>
+
+            <!-- Reaction 6 -->
+            <div class="reaction-card" onclick="speakText('Norepinephrine Adjustment: Adrenaline levels normalize, reducing the constant fight-or-flight state you\'ve been experiencing.')">
+                <div class="reaction-number">6️⃣</div>
+                <div class="reaction-title">Norepinephrine Adjustment</div>
+                <div class="reaction-description">
+                    Adrenaline levels normalize, reducing the constant fight-or-flight state you've been experiencing.
+                </div>
+            </div>
+
+            <!-- Reaction 7 -->
+            <div class="reaction-card" onclick="speakText('GABA Reset: Inhibitory neurotransmitter levels rebalance, helping to calm anxious thoughts and racing mind.')">
+                <div class="reaction-number">7️⃣</div>
+                <div class="reaction-title">GABA Reset</div>
+                <div class="reaction-description">
+                    Inhibitory neurotransmitter levels rebalance, helping to calm anxious thoughts and racing mind.
+                </div>
+            </div>
+
+            <!-- Reaction 8 -->
+            <div class="reaction-card" onclick="speakText('Pheromone Clearance: Residual attraction chemicals are flushed from your system, reducing obsessive thoughts about your ex.')">
+                <div class="reaction-number">8️⃣</div>
+                <div class="reaction-title">Pheromone Clearance</div>
+                <div class="reaction-description">
+                    Residual attraction chemicals are flushed from your system, reducing obsessive thoughts about your ex.
+                </div>
+            </div>
+
+            <!-- Reaction 9 -->
+            <div class="reaction-card" onclick="speakText('Neural Pathway Rewiring: New thought patterns form as old connections weaken, gradually freeing your mind from the past.')">
+                <div class="reaction-number">9️⃣</div>
+                <div class="reaction-title">Neural Pathway Rewiring</div>
+                <div class="reaction-description">
+                    New thought patterns form as old connections weaken, gradually freeing your mind from the past.
+                </div>
+            </div>
+
+            <!-- Reaction 10 -->
+            <div class="reaction-card" onclick="speakText('Emotional Immune System Boost: As you heal, your resilience increases, preparing you for healthier future relationships.')">
+                <div class="reaction-number">🔟</div>
+                <div class="reaction-title">Emotional Immune System Boost</div>
+                <div class="reaction-description">
+                    As you heal, your resilience increases, preparing you for healthier future relationships.
+                </div>
+            </div>
+        </div>
+
+        <div class="summary-section" onclick="speakText('Summary: These ten biochemical reactions represent your body\'s natural healing process. By understanding these changes, you can navigate heartbreak with greater awareness and patience. Remember, just as a wounded body heals over time, so too does a broken heart. Embrace each reaction as evidence of your progress toward renewal and growth.')">
+            <div class="summary-title">💫 Summary 💫</div>
+            <div class="reaction-description">
+                Click here to hear how these chemical reactions work together to help you heal and move forward.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Check if speech synthesis is supported
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set voice properties for better listening experience
+                utterance.rate = 0.9; // Slightly slower rate
+                utterance.pitch = 1.1; // Slightly higher pitch
+                utterance.volume = 0.8; // Moderate volume
+                
+                // Try to get a female voice if available
+                const voices = speechSynthesis.getVoices();
+                if (voices.length > 0) {
+                    const femaleVoices = voices.filter(voice => 
+                        voice.name.includes('Female') || 
+                        voice.name.toLowerCase().includes('woman') ||
+                        voice.lang === 'en-US'
+                    );
+                    
+                    if (femaleVoices.length > 0) {
+                        utterance.voice = femaleVoices[0];
+                    }
+                }
+                
+                speechSynthesis.speak(utterance);
+            } else {
+                alert('Sorry, your browser doesn\'t support text-to-speech.');
+            }
+        }
+
+        // Initialize voices when loaded
+        window.addEventListener('load', () => {
+            // This ensures voices are loaded before first use
+            speechSynthesis.onvoiceschanged = null;
+        });
+    </script>
+</body>
+</html>
